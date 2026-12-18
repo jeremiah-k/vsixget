@@ -101,8 +101,12 @@ vsixget --version
   permissions; run `chmod` on the VSIX if it needs to be shared.
 - **Progress goes to stderr; the final path goes to stdout.** `--quiet` suppresses
   both.
-- **Exit codes:** `0` success, `1` download or runtime failure, `2` usage error,
-  `3` extension/version/platform not found, `130` cancelled.
+- **Exit codes:**
+  - `0` success
+  - `1` download or runtime failure
+  - `2` usage error
+  - `3` extension/version/platform not found
+  - `130` cancelled.
 
 ## Development
 
